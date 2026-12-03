@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" role="img" aria-labelledby="title desc">
+  <title id="title">Распиновка NE555, DIP-8</title>
+  <desc id="desc">Вид сверху. Слева выводы 1–4, справа 8–5.</desc>
+  <rect x="1" y="1" width="678" height="388" rx="18" fill="#f7f8fc" stroke="#d8dce8"/>
+  <text x="340" y="46" text-anchor="middle" fill="#25324a" font-family="Arial,sans-serif" font-size="25" font-weight="700">NE555 · DIP-8 · вид сверху</text>
+  <path d="M278 105h34a28 28 0 0 1 56 0h34v220H278z" fill="#242938" stroke="#111827" stroke-width="3"/>
+  <circle cx="300" cy="125" r="7" fill="#aeb8ca"/>
+  <text x="340" y="219" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="700">NE555</text>
+  <g stroke="#64748b" stroke-width="3" fill="none">
+    <path d="M278 150H214M278 195H214M278 240H214M278 285H214"/>
+    <path d="M402 150h64M402 195h64M402 240h64M402 285h64"/>
+  </g>
+  <g fill="#2563eb" stroke="#fff" stroke-width="2">
+    <circle cx="214" cy="150" r="7"/><circle cx="214" cy="195" r="7"/><circle cx="214" cy="240" r="7"/><circle cx="214" cy="285" r="7"/>
+    <circle cx="466" cy="150" r="7"/><circle cx="466" cy="195" r="7"/><circle cx="466" cy="240" r="7"/><circle cx="466" cy="285" r="7"/>
+  </g>
+  <g fill="#25324a" font-family="Arial,sans-serif" font-size="17">
+    <text x="193" y="156" text-anchor="end">1 · GND</text>
+    <text x="193" y="201" text-anchor="end">2 · TRIG</text>
+    <text x="193" y="246" text-anchor="end">3 · OUT</text>
+    <text x="193" y="291" text-anchor="end">4 · RESET</text>
+    <text x="487" y="156">8 · VCC</text>
+    <text x="487" y="201">7 · DISCH</text>
+    <text x="487" y="246">6 · THRES</text>
+    <text x="487" y="291">5 · CONT</text>
+  </g>
+  <text x="340" y="360" text-anchor="middle" fill="#64748b" font-family="Arial,sans-serif" font-size="15">Ориентируйтесь на выемку корпуса; нумерация идёт против часовой стрелки.</text>
+</svg>

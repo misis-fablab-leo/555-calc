@@ -8,6 +8,18 @@ body {
     transition: background 0.3s;
 }
 
+/* Full-screen cross container */
+#cross-container {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 999;
+    pointer-events: none;
+}
+
 /* Calculator */
 .calculator {
     max-width: 620px;
@@ -16,6 +28,8 @@ body {
     background: white;
     border-radius: 20px;
     box-shadow: 0 10px 35px #00000015;
+    position: relative;
+    z-index: 1;
 }
 
 h1 {
@@ -165,26 +179,13 @@ form button {
     font-weight: 600;
 }
 
-.graph {
-    background-color: white;
-    background-image:
-        linear-gradient(#e8e8f0 1px, transparent 1px),
-        linear-gradient(90deg, #e8e8f0 1px, transparent 1px);
-    background-size: 25px 25px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-}
-
-#waveform {
-    display: block;
+#waveform-canvas {
     width: 100%;
-}
-
-#wave-path {
-    fill: none;
-    stroke: #6515e8;
-    stroke-width: 4;
-    stroke-linejoin: round;
+    height: 180px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #ddd;
 }
 
 .signal-info {
@@ -204,13 +205,16 @@ form button {
     position: fixed;
     top: 20px;
     left: 20px;
-    z-index: 100;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 #colorMenu {
     display: none;
     position: absolute;
-    top: 45px;
+    top: 90px;
     left: 0;
     padding: 10px;
     background: white;
@@ -250,6 +254,11 @@ form button {
 
 .dark-theme .waveform-container h3 {
     color: white;
+}
+
+.dark-theme #waveform-canvas {
+    background: #2a2a32;
+    border-color: #555;
 }
 
 .dark-theme .mode-btn {
