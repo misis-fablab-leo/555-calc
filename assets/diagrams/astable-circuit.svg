@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+  <title id="title">Типовая схема NE555 в астабильном режиме</title>
+  <desc id="desc">Резисторы Ra и Rb, конденсатор C и таймер NE555. Выводы 2 и 6 объединены; вывод 4 и 8 подключены к питанию.</desc>
+  <rect x="1" y="1" width="898" height="458" rx="18" fill="#f7f8fc" stroke="#d8dce8"/>
+  <text x="450" y="42" text-anchor="middle" fill="#25324a" font-family="Arial,sans-serif" font-size="24" font-weight="700">Типовая астабильная схема NE555</text>
+  <g stroke="#334155" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- supply rail and Ra -->
+    <path d="M94 96V124M94 96H150M242 96H328V176H540"/>
+    <path d="M540 236H480V296H540M480 296V337"/>
+    <!-- Rb -->
+    <path d="M328 176V202l-10 8 20 12-20 12 20 12-20 12 20 12-20 12 10 8V296H480"/>
+    <!-- joined trigger and threshold pins -->
+    <path d="M540 236H480M540 296H480"/>
+    <!-- capacitor -->
+    <path d="M480 337V365M460 365H500M460 377H500M480 377V398"/>
+    <!-- reset and VCC -->
+    <path d="M540 116H505V96H94M540 356H505V96M607 396V422M587 422H627M593 430H621M599 438H615"/>
+    <!-- control cap -->
+    <path d="M674 326H730V365M712 365H748M712 377H748M730 377V398"/>
+    <!-- output -->
+    <path d="M674 266H784"/>
+    <!-- grounds -->
+    <path d="M462 398H498M468 406H492M474 414H486M712 398H748M718 406H742M724 414H736"/>
+  </g>
+  <!-- Ra resistor -->
+  <path d="M150 96l10-10 20 20 20-20 20 20 22-10" fill="none" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="328" cy="176" r="5" fill="#334155"/><circle cx="480" cy="296" r="5" fill="#334155"/>
+  <!-- Timer -->
+  <rect x="540" y="96" width="134" height="300" rx="10" fill="#fff" stroke="#334155" stroke-width="3"/>
+  <path d="M600 96a18 18 0 0 0 36 0" fill="#f7f8fc" stroke="#334155" stroke-width="3"/>
+  <text x="607" y="205" text-anchor="middle" fill="#25324a" font-family="Arial,sans-serif" font-size="22" font-weight="700">NE555</text>
+  <g fill="#25324a" font-family="Arial,sans-serif" font-size="14">
+    <text x="551" y="121">8 VCC</text><text x="551" y="181">7 DISCH</text>
+    <text x="551" y="241">6 THRES</text><text x="551" y="301">2 TRIG</text>
+    <text x="551" y="361">4 RESET</text><text x="632" y="271">3 OUT</text>
+    <text x="632" y="331">5 CONT</text><text x="632" y="391">1 GND</text>
+  </g>
+  <g fill="#25324a" font-family="Arial,sans-serif" font-size="17" text-anchor="middle">
+    <text x="196" y="76">Rₐ</text><text x="300" y="250">Rᵦ</text>
+    <text x="480" y="330">C</text><text x="730" y="346">10 nF*</text>
+    <text x="94" y="75">VCC</text><text x="792" y="252">OUT</text>
+  </g>
+  <text x="450" y="450" text-anchor="middle" fill="#64748b" font-family="Arial,sans-serif" font-size="14">* Конденсатор на CONT — рекомендация из даташита TI. Значения Ra, Rb и C выбираются по расчёту.</text>
+</svg>

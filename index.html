@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.0/lib/p5.min.js"></script>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -16,6 +17,7 @@
     <!-- Background color selector -->
     <div class="theme-selector">
         <button onclick="toggleColors()">🎨 Background</button>
+        <button onclick="toggleCross()">✕ Cross</button>
 
         <div id="colorMenu">
             <button onclick="changeBackground('white')">White</button>
@@ -25,6 +27,9 @@
             <button onclick="changeBackground('#222222')">Dark</button>
         </div>
     </div>
+
+    <!-- Full-screen cross (p5) -->
+    <div id="cross-container"></div>
 
     <!-- Calculator -->
     <div class="calculator">
@@ -95,7 +100,7 @@
             <!-- Duty cycle D -->
             <label for="d">Duty Cycle (%)</label>
             <div class="input-group">
-                <input id="d" type="number" step="any" min="50" max="100" placeholder="50 to 100">
+                <input id="d" type="number" step="any" placeholder="Greater than 50 and less than 100">
             </div>
 
             <!-- Capacitance C -->
@@ -140,13 +145,9 @@
             <div class="waveform-container">
 
                 <h3>Signal Waveform</h3>
-                <p>NE555 output signal (3 periods)</p>
+                <p>NE555 output signal (animated) — click to pause/play, hover for cursor</p>
 
-                <div class="graph">
-                    <svg id="waveform" viewBox="0 0 500 150">
-                        <path id="wave-path"></path>
-                    </svg>
-                </div>
+                <div id="waveform-canvas"></div>
 
                 <div class="signal-info">
                     <div>
