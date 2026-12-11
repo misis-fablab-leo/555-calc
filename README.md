@@ -6,6 +6,8 @@
 
 НИТУ МИСИС · курс «Прикладная электроника и программирование»
 
+**Выполнили:** Нуриев Леонид, Мартынова Юлия, Казаков Денис.
+
 <a href="assets/videos/performance.mp4"><img src="assets/photos/orchestra.jpg" alt="Пять готовых синтезаторов NE555" width="420"></a>
 
 **[Открыть NE555 Frequency Calculator](https://misis-fablab-leo.github.io/555-calc/)**
